@@ -1,0 +1,6 @@
+@LowCodeHub.Audit_test_HostAddress = http://localhost:5130
+
+GET {{LowCodeHub.Audit_test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
